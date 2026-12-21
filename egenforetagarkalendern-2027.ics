@@ -578,6 +578,19 @@ UID:egenforetagarkalendern-2027-037@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20271215
 DTEND;VALUE=DATE:20271216
+SUMMARY:Se över bokföringen inför årsskiftet
+DESCRIPTION:Påminnelse: gå igenom bokföringen så att allt är klart att
+  stänga vid årsskiftet och inga fler händelser ska bokföras på 2027.\
+ n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vik
+ tiga-datum-2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-038@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
 SUMMARY:Planera utdelning\, lön och pension
 DESCRIPTION:Påminnelse: se över lön\, utdelningsutrymme och pensionsavs
  ättning innan året är slut.\n\nKälla och fler datum: https://annaleijo
@@ -586,7 +599,7 @@ CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:egenforetagarkalendern-2027-038@annaleijon.se
+UID:egenforetagarkalendern-2027-039@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
