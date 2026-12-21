@@ -44,10 +44,10 @@ UID:egenforetagarkalendern-2027-003@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -92,10 +92,10 @@ UID:egenforetagarkalendern-2027-006@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -140,10 +140,10 @@ UID:egenforetagarkalendern-2027-009@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -171,10 +171,10 @@ UID:egenforetagarkalendern-2027-011@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -237,10 +237,10 @@ UID:egenforetagarkalendern-2027-015@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -285,10 +285,10 @@ UID:egenforetagarkalendern-2027-018@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -316,10 +316,10 @@ UID:egenforetagarkalendern-2027-020@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270730
 DTEND;VALUE=DATE:20270731
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -400,10 +400,10 @@ UID:egenforetagarkalendern-2027-025@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -431,10 +431,10 @@ UID:egenforetagarkalendern-2027-027@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -475,10 +475,10 @@ UID:egenforetagarkalendern-2027-030@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20271029
 DTEND;VALUE=DATE:20271030
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -535,10 +535,10 @@ UID:egenforetagarkalendern-2027-034@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20271130
 DTEND;VALUE=DATE:20271201
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -590,10 +590,10 @@ UID:egenforetagarkalendern-2027-038@annaleijon.se
 DTSTAMP:20261221T120000Z
 DTSTART;VALUE=DATE:20271230
 DTEND;VALUE=DATE:20271231
-SUMMARY:Fakturera månadens arbete
-DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
- fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
- 7.html
+SUMMARY:Tidrapportera och fakturera månadens arbete
+DESCRIPTION:Påminnelse: rapportera månadens tid och skicka ut fakturorna.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
 CATEGORIES:Påminnelse
 TRANSP:TRANSPARENT
 END:VEVENT
