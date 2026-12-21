@@ -1,0 +1,600 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//annaleijon.se//Egenforetagarkalendern 2027//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Egenföretagarkalendern 2027
+X-WR-CALDESC:Viktiga datum 2027 för egenföretagare med kvartalsmoms. Kont
+ rollera alltid ditt eget datum på Mina sidor hos Skatteverket. Från anna
+ leijon.se
+X-WR-TIMEZONE:Europe/Stockholm
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-001@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Börja med bokslutet för 2026
+DESCRIPTION:Påminnelse: samla underlag och gör bokslut för 2026\, så hi
+ nner du med deklaration och årsredovisning.\n\nKälla och fler datum: htt
+ ps://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-002@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Arbetsgivardeklaration och skatt för december 2026
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i december 2026 och betala arbetsgivaravgifter\, avdragen skatt 
+ och F-skatt. Gäller företag med omsättning upp till 40 miljoner kronor.
+ \n\nKälla och fler datum: https://annaleijon.se/egenforetagarkalendern-vi
+ ktiga-datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för december 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-003@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-004@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Arbetsgivardeklaration och skatt för januari
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i januari och betala arbetsgivaravgifter\, avdragen skatt och F-
+ skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nK
+ älla och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga
+ -datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för januari
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-005@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:Kvartalsmoms för oktober–december 2026
+DESCRIPTION:Sista dag att deklarera och betala moms för oktober–december
+  2026. Momsen ska finnas på skattekontot samma dag.\n\nKälla och fler da
+ tum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Moms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kvartalsmoms för oktober–december 2026
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-006@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-007@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+SUMMARY:Arbetsgivardeklaration och skatt för februari
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i februari och betala arbetsgivaravgifter\, avdragen skatt och F
+ -skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nK
+ älla och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga
+ -datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för februari
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-008@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Deklarationen öppnar
+DESCRIPTION:Från 16 mars kan du deklarera i e-tjänsten Min inkomstdeklara
+ tion\, även NE-bilagan för enskild firma.\n\nKälla och fler datum: http
+ s://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Deklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Deklarationen öppnar
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-009@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-010@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270412
+DTEND;VALUE=DATE:20270413
+SUMMARY:Arbetsgivardeklaration och skatt för mars
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i mars och betala arbetsgivaravgifter\, avdragen skatt och F-ska
+ tt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nKäll
+ a och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-dat
+ um-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för mars
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-011@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-012@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270503
+DTEND;VALUE=DATE:20270504
+SUMMARY:Sista dag: inkomstdeklaration (privat\, NE och K10)
+DESCRIPTION:Sista dag att lämna inkomstdeklarationen för privatpersoner o
+ ch enskild firma (NE-bilaga). Äger du ett aktiebolag lämnar du K10 med d
+ in egen deklaration.\n\nKälla och fler datum: https://annaleijon.se/egenf
+ oretagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Deklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sista dag: inkomstdeklaration (privat\, NE och K10)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-013@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Arbetsgivardeklaration och skatt för april
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i april och betala arbetsgivaravgifter\, avdragen skatt och F-sk
+ att. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nKäl
+ la och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-da
+ tum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för april
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-014@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+SUMMARY:Kvartalsmoms för januari–mars
+DESCRIPTION:Sista dag att deklarera och betala moms för januari–mars. Mo
+ msen ska finnas på skattekontot samma dag.\n\nKälla och fler datum: http
+ s://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Moms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kvartalsmoms för januari–mars
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-015@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-016@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Arbetsgivardeklaration och skatt för maj
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i maj och betala arbetsgivaravgifter\, avdragen skatt och F-skat
+ t. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nKälla
+  och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datu
+ m-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för maj
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-017@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Årsstämma senast (AB med kalenderår)
+DESCRIPTION:Aktiebolag ska hålla ordinarie bolagsstämma inom sex månader
+  från räkenskapsårets slut.\n\nKälla och fler datum: https://annaleijo
+ n.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Aktiebolag
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Årsstämma senast (AB med kalenderår)
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-018@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-019@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+SUMMARY:Arbetsgivardeklaration och skatt för juni
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i juni och betala arbetsgivaravgifter\, avdragen skatt och F-ska
+ tt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nKäll
+ a och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-dat
+ um-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för juni
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-020@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-021@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:Årsredovisningen ska vara hos Bolagsverket
+DESCRIPTION:Senast sju månader efter räkenskapsårets slut. 31 juli 2027 
+ är en lördag\, så skicka in i god tid. Förseningsavgift 7 500 kr redan
+  vid en dags försening.\n\nKälla och fler datum: https://annaleijon.se/e
+ genforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Aktiebolag
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Årsredovisningen ska vara hos Bolagsverket
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-022@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Sista dag: aktiebolagets inkomstdeklaration
+DESCRIPTION:Sista dag att lämna Inkomstdeklaration 2 för aktiebolag med r
+ äkenskapsår som slutade i september–december 2026.\n\nKälla och fler 
+ datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.htm
+ l
+CATEGORIES:Aktiebolag
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sista dag: aktiebolagets inkomstdeklaration
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-023@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Arbetsgivardeklaration och skatt för juli
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i juli och betala arbetsgivaravgifter\, avdragen skatt och F-ska
+ tt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nKäll
+ a och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-dat
+ um-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för juli
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-024@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Kvartalsmoms för april–juni
+DESCRIPTION:Sista dag att deklarera och betala moms för april–juni. Moms
+ en ska finnas på skattekontot samma dag.\n\nKälla och fler datum: https:
+ //annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Moms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kvartalsmoms för april–juni
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-025@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-026@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Arbetsgivardeklaration och skatt för augusti
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i augusti och betala arbetsgivaravgifter\, avdragen skatt och F-
+ skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nK
+ älla och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga
+ -datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för augusti
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-027@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-028@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271005
+SUMMARY:Se över preliminärskatten
+DESCRIPTION:Påminnelse: stämmer F-skatten med hur året har gått? Du kan
+  lämna en ny preliminär inkomstdeklaration hos Skatteverket.\n\nKälla o
+ ch fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-
+ 2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-029@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Arbetsgivardeklaration och skatt för september
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i september och betala arbetsgivaravgifter\, avdragen skatt och 
+ F-skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\n
+ Källa och fler datum: https://annaleijon.se/egenforetagarkalendern-viktig
+ a-datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för september
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-030@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-031@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Arbetsgivardeklaration och skatt för oktober
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i oktober och betala arbetsgivaravgifter\, avdragen skatt och F-
+ skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nK
+ älla och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga
+ -datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för oktober
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-032@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+SUMMARY:Kvartalsmoms för juli–september
+DESCRIPTION:Sista dag att deklarera och betala moms för juli–september. 
+ Momsen ska finnas på skattekontot samma dag.\n\nKälla och fler datum: ht
+ tps://annaleijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Moms
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kvartalsmoms för juli–september
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-033@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Använd friskvårdsbidraget före årsskiftet
+DESCRIPTION:Påminnelse: har du och eventuella anställda använt friskvår
+ dsbidraget för 2027?\n\nKälla och fler datum: https://annaleijon.se/egen
+ foretagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-034@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271130
+DTEND;VALUE=DATE:20271201
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-035@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+SUMMARY:Julklappar till anställda och kunder
+DESCRIPTION:Påminnelse: köp julgåvor i tid och kolla Skatteverkets belop
+ psgräns för skattefri julgåva.\n\nKälla och fler datum: https://annale
+ ijon.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-036@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Arbetsgivardeklaration och skatt för november
+DESCRIPTION:Sista dag att lämna arbetsgivardeklaration för löner som bet
+ alades ut i november och betala arbetsgivaravgifter\, avdragen skatt och F
+ -skatt. Gäller företag med omsättning upp till 40 miljoner kronor.\n\nK
+ älla och fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga
+ -datum-2027.html
+CATEGORIES:Arbetsgivardeklaration
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Arbetsgivardeklaration och skatt för november
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-037@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Planera utdelning\, lön och pension
+DESCRIPTION:Påminnelse: se över lön\, utdelningsutrymme och pensionsavs
+ ättning innan året är slut.\n\nKälla och fler datum: https://annaleijo
+ n.se/egenforetagarkalendern-viktiga-datum-2027.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:egenforetagarkalendern-2027-038@annaleijon.se
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+SUMMARY:Fakturera månadens arbete
+DESCRIPTION:Påminnelse: skicka ut fakturorna för månaden.\n\nKälla och 
+ fler datum: https://annaleijon.se/egenforetagarkalendern-viktiga-datum-202
+ 7.html
+CATEGORIES:Påminnelse
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
